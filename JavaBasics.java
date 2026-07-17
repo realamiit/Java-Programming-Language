@@ -1,6 +1,6 @@
 public class JavaBasics{
     public static void main (String[] args){
-        // ..........    write youre java code Here
+        // ..........write youre java code Here
     }
 }
 
