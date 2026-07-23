@@ -20,7 +20,7 @@ public class UserInput {
         System.out.println("Enter your Long type value "); 
         long longg = sc.nextLong(); // also it have there own limit from  -9,223,372,036,854,775,808 to 9,223,372,036,854,775,807 memory size is 8bytes(64bits)
 
-        System.out.println();
+        System.out.println(s1+s2+f1+b1+B2+shortt+longg);
 
 
 
