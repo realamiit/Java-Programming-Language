@@ -8,12 +8,12 @@ public class sumUsingUserinput {
         System.out.println("Enter your Second value");
         int b = sc.nextInt();
         int c = a+b;
-        int d = a * b;
+        int product = a * b; // product of a&b
         int e = a - b;
         int f = a / b;
 
         System.out.println("The Sum of first and second value = " + c);
-        System.out.println("The Mul of first and second value = " + d);
+        System.out.println("The Mul of first and second value = " + product);
         System.out.println("The Sub of first and second value = " + e);
         System.out.println("The Div of first and second value = " + f);
 
