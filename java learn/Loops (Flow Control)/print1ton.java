@@ -9,8 +9,9 @@ public class print1ton {
          
         while(counter <= range) {
             System.out.print(counter+" ");
-            // counter++;
+            counter++;
         }
+        System.out.println();
         sc.close();
     }
 }
