@@ -1,6 +1,6 @@
 /**
  * forLoop
- * Structure is 
+ * Structure is:  
  * for (initialisation; condation; updation) {
  *     do Somthing
  * }
