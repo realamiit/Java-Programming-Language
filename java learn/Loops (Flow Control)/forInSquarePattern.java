@@ -7,3 +7,6 @@ public class forInSquarePattern {
         }
     }
 }
+
+
+//  this is not optmal sollution its just bruteForce
