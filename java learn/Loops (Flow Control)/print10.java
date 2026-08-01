@@ -1,6 +1,11 @@
 import java.util.Scanner;
 
 public class print10 {
+    /*
+    Solve this Qustion using do while loop and break Statement also the question
+    is when user gave input any number it print and
+    if the user put 10 than the loop is going to break right now!!
+    */
     public static void main(String[] args) {
         Scanner sx = new Scanner (System.in);
         System.out.println("Enter your number");
