@@ -8,7 +8,7 @@ public class reverseOfNumber {
 
         while (num > 0) {
             int rev = num % 10;
-            System.out.print(rev + " ");
+            System.out.print(rev);
             num = num / 10;
             // num/=10
         }
