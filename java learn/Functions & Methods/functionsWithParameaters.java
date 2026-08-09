@@ -16,7 +16,7 @@ public class functionsWithParameaters {
         System.out.println("The Sum is: "+sum);
     }
 
-    public static void calculateMul(){
+    public static void calculateMul(int a, int b){
         
         int sum = a*b;
         System.out.println("The Sum is: "+sum);
