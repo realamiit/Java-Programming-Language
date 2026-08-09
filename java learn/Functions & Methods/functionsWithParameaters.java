@@ -34,7 +34,7 @@ public class functionsWithParameaters {
         System.out.println("The sub is: "+sub);
     }
 
-    public static int calculatemod(int a, int b){
+    public static int calculatemod(int a, int b){    // parameaters or formal parameaters
         
         int mod = a%b;
         return mod;
@@ -46,7 +46,7 @@ public class functionsWithParameaters {
         int a = sc.nextInt();
         System.out.println("Enter Your Second Number");
         int b = sc.nextInt();
-        int mod = calculatemod(a, b);
+        int mod = calculatemod(a, b);         // Arguments or actual parameaters
         System.out.println("The mod is: "+mod);
 
         sc.close();
@@ -61,4 +61,10 @@ public class functionsWithParameaters {
 
   return Statement;
   }
+
+
+  Summerization: 
+  There are 2 types of parameaters :
+  1. Parameaters this is also knone or called normal parameaters (parameaters), also write on function defination .
+  2. Actual parameaters is also knowne as arguments parameaters, it comes at when we calling function than it will comes.
 */
