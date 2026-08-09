@@ -16,28 +16,29 @@ public class functionsWithParameaters {
         System.out.println("The Sum is: "+sum);
     }
 
-    public static void calculateMul(int a, int b){
+    public static void calculatemul(int a, int b){
         
-        int sum = a*b;
-        System.out.println("The Sum is: "+sum);
+        int mul = a*b;
+        System.out.println("The mul is: "+mul);
     }
 
-    public static void calculateDiv(int a, int b){
+    public static void calculatediv(int a, int b){
        
-        int sum = a/b;
-        System.out.println("The Sum is: "+sum);
+        int div = a/b;
+        System.out.println("The div is: "+div);
     }
 
-    public static void calculateSub(int a,int b){
+    public static void calculatesub(int a,int b){
        
-        int sum = a-b;
-        System.out.println("The Sum is: "+sum);
+        int sub = a-b;
+        System.out.println("The sub is: "+sub);
     }
 
-    public static void calculateMod(int a, int b){
+    public static int calculatemod(int a, int b){
         
-        int sum = a%b;
-        System.out.println("The Sum is: "+sum);
+        int mod = a%b;
+        return mod;
+       
     }
     public static void main (String[] args){
         Scanner sc = new Scanner(System.in);
@@ -45,7 +46,8 @@ public class functionsWithParameaters {
         int a = sc.nextInt();
         System.out.println("Enter Your Second Number");
         int b = sc.nextInt();
-        calculateMod(a, b);
+        int mod = calculatemod(a, b);
+        System.out.println("The mod is: "+mod);
 
         sc.close();
     }
