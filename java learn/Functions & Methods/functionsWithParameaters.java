@@ -10,68 +10,44 @@ public class functionsWithParameaters {
         }
     }
 
-    public static void calculateSum(){
+    public static void calculateSum(int a, int b){
 
-        Scanner sc = new Scanner(System.in);
-        System.out.println("Enter Your First Number");
-        int a = sc.nextInt();
-        System.out.println("Enter Your Second Number");
-        int b = sc.nextInt();
         int sum = a+b;
         System.out.println("The Sum is: "+sum);
-
-        sc.close();
     }
 
     public static void calculateMul(){
-        Scanner sc = new Scanner(System.in);
-        System.out.println("Enter Your First Number");
-        int a = sc.nextInt();
-        System.out.println("Enter Your Second Number");
-        int b = sc.nextInt();
+        
         int sum = a*b;
         System.out.println("The Sum is: "+sum);
-
-        sc.close();
     }
 
-    public static void calculateDiv(){
-        Scanner sc = new Scanner(System.in);
-        System.out.println("Enter Your First Number");
-        int a = sc.nextInt();
-        System.out.println("Enter Your Second Number");
-        int b = sc.nextInt();
+    public static void calculateDiv(int a, int b){
+       
         int sum = a/b;
         System.out.println("The Sum is: "+sum);
-
-        sc.close();
     }
 
-    public static void calculateSub(){
-        Scanner sc = new Scanner(System.in);
-        System.out.println("Enter Your First Number");
-        int a = sc.nextInt();
-        System.out.println("Enter Your Second Number");
-        int b = sc.nextInt();
+    public static void calculateSub(int a,int b){
+       
         int sum = a-b;
         System.out.println("The Sum is: "+sum);
-
-        sc.close();
     }
 
-    public static void calculateMod(){
+    public static void calculateMod(int a, int b){
+        
+        int sum = a%b;
+        System.out.println("The Sum is: "+sum);
+    }
+    public static void main (String[] args){
         Scanner sc = new Scanner(System.in);
         System.out.println("Enter Your First Number");
         int a = sc.nextInt();
         System.out.println("Enter Your Second Number");
         int b = sc.nextInt();
-        int sum = a%b;
-        System.out.println("The Sum is: "+sum);
+        calculateMod(a, b);
 
         sc.close();
-    }
-    public static void main (String[] args){
-        calculateMod();
     }
 }
   
