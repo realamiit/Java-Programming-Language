@@ -4,7 +4,7 @@ public class factorial {
         for(int i=1; i<=n; i++) {
              f = f*i;
         }
-        return f;
+        return f;   // factorial of loop
     }
     public static void main(String[] args) {
         int findFactorial = fact(5);
