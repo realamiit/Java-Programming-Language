@@ -6,6 +6,7 @@ public class factorial {
         }
         return f;   // factorial of loop
     }
+
     public static void main(String[] args) {
         int findFactorial = fact(5);
         System.out.println(findFactorial);
