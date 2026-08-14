@@ -1,4 +1,6 @@
 public class primeOrNot {
+
+    //  this is optmiize Sollution to finde prime or not
     public static int primeornot(int n) {
         if (n <= 1) {
             return 0;
