@@ -16,6 +16,6 @@ public class primesRange {
         System.out.println();
     }
     public static void main(String[] args) {
-        PrimesInRange(20);
+        PrimesInRange(6);
     }
 }
