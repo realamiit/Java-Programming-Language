@@ -13,9 +13,9 @@ public class sumUsingUserinput {
         int f = a / b;
 
         System.out.println("The Sum of first and second value = " + c);
-        System.out.println("The Mul of first and second value = " + product);
-        System.out.println("The Sub of first and second value = " + e);
-        System.out.println("The Div of first and second value = " + f);
+        System.out.println("The Multiply of first and second value = " + product);
+        System.out.println("The Substitution of first and second value = " + e);
+        System.out.println("The Division of first and second value = " + f);
 
         sc.close();
     }

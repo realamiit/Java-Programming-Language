@@ -12,7 +12,7 @@ public class UserInput {
         System.out.println("Enter your CGPA Which you Achive In Your whole Graduation");
         float f1 = sc.nextFloat(); 
         System.out.println("Ener youe byte value");
-        byte b1 = sc.nextByte();  //  and also keeep in your mind  byte has there own limit which is [-128 to 127] all no of byte is 256 we can't byond the limit of it like 257,399,-154
+        byte b1 = sc.nextByte();  //  and also keeep in your mind  byte has there own limit which is [-128 to 127] all no of byte is 256 we can't byond the limit of  like 257,399,-154 or any number 
         System.out.println("Make Sure Are you Indian true/false");
         boolean  B2 = sc.nextBoolean(); 
         System.out.println("Enter Short type Value ");
