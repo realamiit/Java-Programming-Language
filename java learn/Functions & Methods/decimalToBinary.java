@@ -18,6 +18,6 @@ public class decimalToBinary {
     System.out.println("Binary number form of "+ myNumForm + " = " + binNum);
 }
     public static void main(String[] args) {
-       decToBin(5);
+       decToBin(15);
     }
 };
