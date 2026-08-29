@@ -13,5 +13,7 @@ public class someMethodInMath {
 
     public static void main(String[] args) {
         
+    
+        
     }
 }

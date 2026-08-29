@@ -14,6 +14,7 @@ public class sumOfDigits {
         int digits = sc.nextInt();
         System.out.println("The sum is " + sumDigits(digits));
 
+        sc.close();
     }
 
     public static int sumDigits(int n) {
