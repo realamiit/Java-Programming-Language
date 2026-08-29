@@ -26,7 +26,7 @@ public class palindrome {
         int palindrome = sc.nextInt();
 
         if (isPalindrome(palindrome)) {
-            System.out.println("Number : "+palindrome+"is a Palindrome");
+            System.out.println("Number : "+palindrome+" is a Palindrome");
         } else {
             System.out.println("Number : "+palindrome+" is not a Palindrome");
         }
