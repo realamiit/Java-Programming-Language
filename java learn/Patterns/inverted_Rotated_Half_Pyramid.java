@@ -57,6 +57,6 @@ public class inverted_Rotated_Half_Pyramid {
     public static void main(String[] args) {
         inverted_Rotated(10);
         Half_Pyramid(6);
-        Pyramid(13);
+        Pyramid(10);
     }
 }
