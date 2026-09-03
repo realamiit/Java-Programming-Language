@@ -13,5 +13,4 @@ public class floydsTriangle {
     public static void main(String[] args) {
         floyds_triangle(5);
     }
-    
-}
+};
