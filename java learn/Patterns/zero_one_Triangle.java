@@ -1,5 +1,9 @@
 /**
- * zero_Tri
+ * zero_one_Triangle : 
+ * i = outer loop (Row)
+ * j = inner loop (Col)
+ * logic (i+j) = even = print "1";
+ * logic (i+j) = odd = print "0";
  */
 public class zero_one_Triangle {
 
