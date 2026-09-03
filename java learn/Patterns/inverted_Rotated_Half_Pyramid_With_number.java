@@ -16,5 +16,4 @@ public class inverted_Rotated_Half_Pyramid_With_number {
     public static void main(String[] args) {
         invert_Rotate_Half_Pyramid_With_num(6);
     }
-    
 }
