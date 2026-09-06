@@ -1,5 +1,5 @@
 /**
- * zero_one_Triangle : 
+ * zero_one_Triangle : (Binary number Triangle)
  * i = outer loop (Row)
  * j = inner loop (Col)
  * logic (i+j) = even = print "1";
