@@ -10,7 +10,7 @@ public class hollowRombous {
             for(int j=1; j<=(n-i); j++) {
                 System.out.print(" ");
             }
-            // Hollow Rectangle Stars
+            // this logic from hpollow rectangle Hollow Rectangle Stars
             for(int j=1; j<=n; j++) {
                 if(i == 1 || i == n || j == 1 || j == n) {
                     System.out.print("*");
