@@ -1,5 +1,5 @@
 /**
- * diamond
+ * Diamond Pattern: 
  */
 public class diamond {
 
@@ -30,6 +30,18 @@ public class diamond {
             System.out.println();
         }
     }
+
+    /*
+    Output is :
+
+    *
+   * *
+  * * *
+ * * * *
+ * * * *
+  * * *
+   * *
+    */
 
     // Number of stares Odd same Dimand pattern 
     public static void Odd_Diamand_Pattern(int n) {
@@ -66,10 +78,21 @@ public class diamond {
      {(2*(i-1) / 2*(i+1))} bothe are same but as
     are need that's why we use 2*(i-1)+1
     and the same logics according to class diamond_pattern(); 
+
+    the Output is :
+
+   *
+  ***
+ *****
+*******
+*******
+ *****
+  ***
+   *
     */
 
     public static void main(String[] args) {
-        // diamond_pattern(4);
+        diamond_pattern(4);
         Odd_Diamand_Pattern(4);
     }
 
