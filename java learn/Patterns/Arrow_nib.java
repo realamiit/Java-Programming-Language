@@ -8,7 +8,7 @@ public class Arrow_Nib {
             }
 
             // spaces
-            for (int j = 1; j <=  (n - i); j++) {
+            for (int j = 1; j <= (n - i); j++) {
                 System.out.print(" ");
             }
 
@@ -27,7 +27,7 @@ public class Arrow_Nib {
                 System.out.print("*");
             }
             // Spaces
-            for (int j = 1; j <= 2*hashCo(n - i); j++) {
+            for (int j = 1; j <= (n - i); j++) {
                 System.out.print(" ");
             }
             // STars
