@@ -59,6 +59,15 @@ public class diamond {
         }
     }
 
+    /*
+    Is pattern ka logics to same hi thha but hme odd number
+     of Stars print krwana tha thats why
+    the starline in we use odd number of method that was
+     {(2*(i-1) / 2*(i+1))} bothe are same but as
+    are need that's why we use 2*(i-1)+1
+    and the same logics according to class diamond_pattern(); 
+    */
+
     public static void main(String[] args) {
         // diamond_pattern(4);
         Odd_Diamand_Pattern(4);
