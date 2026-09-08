@@ -40,6 +40,8 @@ public class ArrayIOU {
         int Precentage = (marks[0] + marks[1] + marks[2] + marks[3] + marks[4] + marks[5] + marks[6] + marks[7]) / 8;
         System.out.println("Precentage of all Subject : " +Precentage+"%");
 
+        System.out.println("Array ki Lenth Hain : "+marks.length);
+
         sc.close();
     }
 }
