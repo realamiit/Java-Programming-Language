@@ -23,7 +23,15 @@ public class ArrayIOU {
         marks[6] = sc.nextInt(); // Software Engineering(SDLC)
         marks[7] = sc.nextInt(); // Data Structure & Algorithem
 
-        System.out.println(marks[1]);
+        System.out.println("Computer network"+marks[0]);
+        System.out.println("Computer Arcetecture"+marks[1]);
+        System.out.println("Data Structure & Algorithem"+marks[2]);
+        System.out.println("Computer Software"+marks[3]);
+        System.out.println("Computer Programming"+marks[4]);
+        System.out.println("SLC"+marks[5]);
+        System.out.println("Java"+marks[6]);
+        System.out.println("MERN Stack"+marks[7]);
+
 
         sc.close();
     }
