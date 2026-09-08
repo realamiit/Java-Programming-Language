@@ -1,5 +1,10 @@
 /**
- * ArrayCC
+ * Array: Sume Important Questions 
+ * Why Arrays Start always From Zero ?..
+ * Behind the reason is Array Start from zero(0) because in Array Zero(0)
+ * based in All types of Indexing.
+ * 
+ * Defination Array: List of Elements of the same type placed in a contiguous memory Allocation.
  */
 public class ArrayCC {
 
