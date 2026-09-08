@@ -32,6 +32,14 @@ public class ArrayIOU {
         System.out.println("Java : "+marks[6]);
         System.out.println("MERN Stack : "+marks[7]);
 
+        marks[2] = marks[2] + 1;  // Any Operaters we can use here as per need
+        System.out.println("Data Structure & Algorithem = "+marks[2]);
+
+        // Find Precentage of the all subject
+
+        int Precentage = (marks[0] + marks[1] + marks[2] + marks[3] + marks[4] + marks[5] + marks[6] + marks[7]) / 8;
+        System.out.println("Precentage of all Subject : " +Precentage+"%");
+
         sc.close();
     }
 }
