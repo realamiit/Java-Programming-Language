@@ -81,15 +81,15 @@ public class diamond {
 
     the Output is :
 
-   *
-  ***
- *****
-*******
-*******
- *****
-  ***
-   *
-    */
+      *
+     ***
+    *****
+   *******
+   *******
+    *****
+     ***
+      *
+       */
 
     public static void main(String[] args) {
         diamond_pattern(4);
