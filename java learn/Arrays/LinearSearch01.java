@@ -1,0 +1,24 @@
+/**
+ * Linear Search
+ */
+public class LinearSearch01 {
+
+    public static String Ordered_Food(String[] menue, String Order) {
+        for(int i=0; i<menue.length; i++) {
+            System.out.println();
+        }
+        System.out.println(-1);
+    }
+    public static void main(String[] args) {
+        String[] menue = {"Dosa", "Not-Soopy-Noobles", "Soopy Noodles", "Magee", "Pasta", "Cold Drink", "Samose", "Momos", "Spring Roll", "Alu peties", "Burgger"};
+        String Order = "Pasta";
+
+        String index = Ordered_Food(menue, Order);
+        if(index == "-1") {
+            System.out.println("Here's No Dish Avilable to this name!! Order Somthings Else!!");
+        }else {
+            System.out.println("Thank'U for Ordering It will Recived From Counter");
+        }
+    }
+    
+}

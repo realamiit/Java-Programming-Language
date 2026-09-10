@@ -16,8 +16,9 @@ public class linearSearch {
 
     public static void main(String[] args) {
         int[] numbers = { 22, 44, 23, 55, 33, 77,25, 87, 67, 55, 54 };
+        int target = 33;
 
-        int index = Linear_Search(numbers, 20);
+        int index = Linear_Search(numbers, target);
         if(index == -1) {
             System.out.println("Not found");
         } else {
