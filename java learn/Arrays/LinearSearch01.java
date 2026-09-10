@@ -5,9 +5,9 @@ public class LinearSearch01 {
 
     public static String Ordered_Food(String[] menue, String Order) {
         for(int i=0; i<menue.length; i++) {
-            System.out.println();
+            System.out.println(menue[i]);
         }
-        System.out.println(-1);
+        return "-1";
     }
     public static void main(String[] args) {
         String[] menue = {"Dosa", "Not-Soopy-Noobles", "Soopy Noodles", "Magee", "Pasta", "Cold Drink", "Samose", "Momos", "Spring Roll", "Alu peties", "Burgger"};
@@ -17,7 +17,7 @@ public class LinearSearch01 {
         if(index == "-1") {
             System.out.println("Here's No Dish Avilable to this name!! Order Somthings Else!!");
         }else {
-            System.out.println("Thank'U for Ordering It will Recived From Counter");
+            System.out.println("Thank'U for Ordering!! You are order "+ index+" it will Recived From Counter");
         }
     }
     
