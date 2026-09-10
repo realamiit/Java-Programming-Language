@@ -1,17 +1,15 @@
 /**
- * linearSearch
+ * Linear Search
  */
 public class linearSearch {
 
     public static int Linear_Search(int numbers[] , int target) {
         
-        
         for(int i=0; i < numbers.length; i++){
 
             if(numbers[i] == target) {
               return i;
-            } 
-            
+            }   
         }
          return -1;
     }
@@ -19,13 +17,14 @@ public class linearSearch {
     public static void main(String[] args) {
         int[] numbers = { 22, 44, 23, 55, 33, 77,25, 87, 67, 55, 54 };
 
-        int index = Linear_Search(numbers, 25);
+        int index = Linear_Search(numbers, 20);
         if(index == -1) {
-            System.out.println("not found");
+            System.out.println("Not found");
         } else {
             System.out.println("Targeted is at index : " + index);
         }
 
-        
     }
 }
+
+// Time Complexicity is : O(n) becaue our for loop go with n times that's why O(n)
