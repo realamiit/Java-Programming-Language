@@ -15,7 +15,7 @@ public class LinearSearch01 {
     public static void main(String[] args) {
         String[] menue = { "Dosa", "Not-Soopy-Noobles", "Soopy Noodles", "Magee", "Pasta", "Cold Drink", "Samose",
                 "Momos", "Spring Roll", "Alu peties", "Burgger" };
-        String Order = "Pasta";
+        String Order = "Cold Drink";
 
         String index = Ordered_Food(menue, Order);
         if (index == "-1") {
