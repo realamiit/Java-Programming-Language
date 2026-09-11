@@ -4,12 +4,13 @@
 public class LinearSearch01 {
 
     public static String Ordered_Food(String[] menue, String Order) {
-        for(int i=0; i<menue.length; i++) {
-            System.out.println(menue[i]);
+      for (int i = 0; i < menue.length; i++) {
+        if (menue[i].equals(Order)) {
+            return String.valueOf(i);
         }
-        return "-1";
     }
-    public static void main(String[] args) {
+    return "-1";
+}    public static void main(String[] args) {
         String[] menue = {"Dosa", "Not-Soopy-Noobles", "Soopy Noodles", "Magee", "Pasta", "Cold Drink", "Samose", "Momos", "Spring Roll", "Alu peties", "Burgger"};
         String Order = "Pasta";
 
