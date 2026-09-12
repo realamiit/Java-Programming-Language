@@ -13,7 +13,7 @@ public class LinearSearch01 {
     }
 
     public static void main(String[] args) {
-        String[] menue = { "Dosa", "Not-Soopy-Noobles", "Soopy Noodles", "Magee", "Pasta", "Cold Drink", "Samose",
+        String[] menue = { "Dosa", "Not-Soppy-Noobles", "Soppy Noodles", "Magee", "Pasta", "Cold Drink", "Samose",
                 "Momos", "Spring Roll", "Alu peties", "Burgger" };
         String Order = "Cold Drink";
 
@@ -21,7 +21,7 @@ public class LinearSearch01 {
         if (index == "-1") {
             System.out.println("Here's No Dish Avilable to this name!! Order Somthings Else!!");
         } else {
-            System.out.println("Thank'U for Ordering!! You are order " + index + " it will Recived From Counter");
+            System.out.println("Thank'U for Ordering!! You are order " + index + " it will Recived From the Counter");
         }
     }
 
