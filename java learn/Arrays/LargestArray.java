@@ -1,4 +1,4 @@
-import java.util.*;
+// import java.util.*;
 
 /**
  * Largest in Array
@@ -6,7 +6,7 @@ import java.util.*;
 public class LargestArray {
 
     public static int getLarges(int arr[]) {
-        int largererValue = Integer.MIN_VALUE; // - infinity  here we create variable
+        int largererValue = Integer.MIN_VALUE; // - infinity  here we create variable 
         for (int i = 0; i < arr.length; i++) {
             if (largererValue < arr[i]) {
                 largererValue = arr[i];
@@ -24,3 +24,6 @@ public class LargestArray {
 }
 
 // For +infinity = Integer.MAX_VALUE;
+
+// if we put i = 1 the we get Error Can u gees what is the error behind this 
+// the error is ? the error is the type of error Execption handling (ArrayIndexOutOfBoundsException) 
