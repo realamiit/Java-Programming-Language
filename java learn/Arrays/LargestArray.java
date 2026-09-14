@@ -1,44 +1,27 @@
+import java.util.*;
 /**
  * Largest in Array
  */
 public class LargestArray {
 
-    public static void pattern(int n) {
-        // First half
-        for(int i=1; i<=n; i++) {
-            // printing Stars
-            for(int j=1; j<=i; j++) {
-                System.out.print("*");
-            }
-            // Printing Spaces
-            for(int j=1; j<=2*(n-i); j++) {
-                System.out.print(" ");
-            }
-            // printing Stars
-            for(int j=1; j<=i; j++){
-                System.out.print("*");
-            }
-            System.out.println();
-        }
-        // Second Half
-        for(int i=n; i>=1; i--) {
-            // Printing Stars
-            for(int j=1; j<=i; j++) {
-                System.out.print("*");
-            }
-            // Printing Spaces
-            for(int j=1; j<=2*(n-i); j++){
-                System.out.print(" ");
-            }
-            // printing Stars
-            for(int j=1; j<=i; j++) {
-                System.out.print("*");
-            }
-            System.out.println();
-        }
+
+    public static int getLarges(int arr[]){
+        int largererValue = Integer.MIN_VALUE; // - infinity
+    for(int i=0; i<arr.length; i++) {
+    if(largererValue < arr[i]) {
+        largererValue = arr[i];
     }
+    }
+    return  largererValue;
+}
     public static void main(String[] args) {
-       pattern(8);
+       int[] arr = {2, 4, 50, 7, 9, 5, 13};
+       System.out.println("Geting Passed Number is : "+ getLarges(arr));
+       
+       
     }
     
 }
+
+
+// For +infinity = Integer.MAX_VALUE;
