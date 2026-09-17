@@ -13,7 +13,7 @@ public class ArrayCC {
 
         int numbers[] = { 1, 3, 5, 6 };
 
-        int moreNumber[] = { 7, 8, 9, 10, 12 };
+        int moreNumber[] = { 7, 8, 9, 10, 7,  12 };
 
         String fruits[] = { "Apple", "Mango", "Orange", "Pineapple", "Litchi" };
 
