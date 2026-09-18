@@ -13,15 +13,24 @@ public class rem {
         }
         double average = (double) sum / count;
 
-        // Count digits greater thann averageeee
+        // Count digits greater than averageeee
         temp = n;
         int ans = 0;
         while (temp > 0) {
             int digit = temp % 10;
             if (digit > average) {
                 ans++;
+                temp /= 10;
             }
-            temp /= 10;
+            while(n>10) {
+                int digitSum = 0;
+                while(n>0){
+                    digitSum += n%10;
+                    n= n/10;
+                }
+                n=digitSum;
+            }
+            
         }
         System.out.println(ans);
     }
