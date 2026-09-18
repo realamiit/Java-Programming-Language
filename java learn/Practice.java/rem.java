@@ -13,7 +13,7 @@ public class rem {
         }
         double average = (double) sum / count;
 
-        // Count digits greater than average
+        // Count digits greater than averageeee
         temp = n;
         int ans = 0;
         while (temp > 0) {
