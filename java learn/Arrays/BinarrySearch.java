@@ -31,3 +31,5 @@ public class BinarrySearch {
     }
     
 }
+
+// time Complexicity = O(log n)
