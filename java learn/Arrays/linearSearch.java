@@ -3,10 +3,8 @@
  */
 public class linearSearch {
 
-    public static int Linear_Search(int numbers[] , int target) {
-        
+    public static int Linear_Search(int numbers[] , int target) {     
         for(int i=0; i < numbers.length; i++){
-
             if(numbers[i] == target) {
               return i;
             }   
