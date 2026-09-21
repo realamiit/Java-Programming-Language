@@ -13,14 +13,21 @@ public class ArrayIOU {
         // int pyh;
         // int phy =  sc.nextInt();
         
-    
+        System.out.println("Enter Your Physics Marks :");
         marks[0] = sc.nextInt(); // Physics
-        marks[1] = sc.nextInt(); // Chemastry
+        System.out.println("Enter Your Chemetry Marks :");
+        marks[1] = sc.nextInt(); // Chemestry
+        System.out.println("Enter Your Mathmatics Marks :");
         marks[2] = sc.nextInt(); // Mathmatics
+        System.out.println("Enter Your Computer Network Marks :");
         marks[3] = sc.nextInt(); // Computer Network
+        System.out.println("Enter Your Java Marks :");
         marks[4] = sc.nextInt(); // java 
-        marks[5] = sc.nextInt(); // Busseness Communication
+        System.out.println("Enter Your Verbal Communication Marks :");
+        marks[5] = sc.nextInt(); // Verbal Communication
+        System.out.println("Enter Your Software Engineering  Marks :");
         marks[6] = sc.nextInt(); // Software Engineering(SDLC)
+        System.out.println("Enter Your Data Structure & Algorithem Marks");
         marks[7] = sc.nextInt(); // Data Structure & Algorithem
 
         System.out.println("Computer network : "+marks[0]);
