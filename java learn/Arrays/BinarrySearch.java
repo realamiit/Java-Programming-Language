@@ -24,7 +24,7 @@ public class BinarrySearch {
     public static void main(String[] args) {
 
         // Binary Search ke liye Arrya of element ko sorted hona jaruri hai 
-        int[] arr = {5, 15, 22, 22, 44, 63, 77, 95};  //  sorted Array
+        int[] arr = {5, 15, 22, 22, 44, 63, 77, 95};  //  sorted Array it is compalasary in binary search
         int key = 63;
 
         System.out.println("Index of the kye Of Value is : "+ binary_Search(arr, key));
