@@ -3,6 +3,7 @@
  */
 public class PrintSubarrays {
     public static void Print_subarrays(int Number[]) {
+        int ts = 0;
         for (int i = 0; i < Number.length; i++) {
             int Start = i;
             for (int j = 0; j < Number.length; j++) {
@@ -10,10 +11,13 @@ public class PrintSubarrays {
                 for (int k = Start; k <= End; k++) {
                     System.out.print(Number[k] + " ");
                 }
+                ts++;
                 System.out.println();
+    
             }
             System.out.println();
         }
+        System.out.println("Totam SubArray is : "+ts);
     }
 
     public static void main(String[] args) {
