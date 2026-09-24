@@ -34,6 +34,7 @@ public class PrintPairs {
 Total numbers of pairs = 15
 
 Time Complexicity : O(N2)
+Space Complexicity : O(1)
 
 tp proportional to n2 thatts why n+(n-1)+(n-2)+(n-3)+(n-4)+(n-5) so on thats why
 */
