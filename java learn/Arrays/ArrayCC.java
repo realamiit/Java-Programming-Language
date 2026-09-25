@@ -1,6 +1,6 @@
 /**
  * Array: Sume Important Questions 
- * Why Arrays Start always From Zero ?..
+ * Why Arrays Start always From Zero ?...
  * Behind the reason is Array Start from zero(0) because in Array Zero(0)
  * based in All types of Indexing.
  * 
@@ -15,7 +15,7 @@ public class ArrayCC {
 
         int moreNumber[] = { 7, 8, 9, 10, 7,  12 };
 
-        String fruits[] = { "Apple", "Mango", "Orange", "Pineapple", "Litchi" };
+        String fruits[] = { "Apple", "Mango", "Chikuu", "Orange", "Pineapple", "Litchi" };
 
         System.out.println(fruits[4]);
         System.out.println(moreNumber);
