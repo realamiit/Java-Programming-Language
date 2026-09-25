@@ -1,7 +1,4 @@
-/**
- * Passing Array as Argument
- * Note: Arrays Pass by Referance
- */
+
 public class ArrayAsArgument {
     public static void Update(int marks[], int nonChangable) {
         nonChangable = 10;
@@ -23,3 +20,14 @@ public class ArrayAsArgument {
         System.out.println();
     }
 }
+
+/**
+ * Passing Array as Argument
+ * Note: Arrays Pass by Referance
+ yha pe Array ko as a argument Call kiya ja rha hai kaise ki
+ hmare Array ki joo bhi Stituvatino hai ussko call bhi krna hai to hme as a argument apne 
+ marks me +1 add krke btana jaise ko input me 98,99,89,79 than the output
+ is : 99,100,90,80 ye uska aoutput aur jo hmne eek aur 
+ nonchangable bnaya hai uski value nhi change hogiiii kyuki vo hmare array ke bahr hai 
+ hm kuch changes krte hai aur hme 
+ */
