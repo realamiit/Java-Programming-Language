@@ -1,4 +1,3 @@
-
 public class ArrayAsArgument {
     public static void Update(int marks[], int nonChangable) {
         nonChangable = 10;
