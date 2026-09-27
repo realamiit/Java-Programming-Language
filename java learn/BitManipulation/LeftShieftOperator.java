@@ -1,0 +1,7 @@
+/**
+ * LeftShieftOperator
+ */
+public class LeftShieftOperator {
+
+    
+}
