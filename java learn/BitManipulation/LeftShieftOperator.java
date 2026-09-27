@@ -21,7 +21,7 @@ public class LeftShieftOperator {
             System.out.println("new bit");
         }
     } 
-
+/*  */
     public static void main(String[] args) {
         Set_or_Non_Set(13);
 
