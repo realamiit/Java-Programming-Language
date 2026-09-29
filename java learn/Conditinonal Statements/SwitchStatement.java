@@ -16,7 +16,7 @@ public class SwitchStatement {
              break;
             case 7: System.out.println("Today is SaturDay");
              break;
-            default: System.out.println("Areee🤣 din 7 hi hote hai 😁");
+            default: System.out.println("Areee din 7 hi hote hai");
              break;
         }
     }
@@ -31,12 +31,7 @@ public class SwitchStatement {
   case1:
  
   case2:
- 
-  case3:
- 
-  case4:
- 
-  case5:
+  ... so on 
  
   default:
   }
