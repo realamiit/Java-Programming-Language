@@ -1,14 +1,14 @@
 /**
  * Clear Bit
  * 
- * {(n = n & ~(1<<i))}
+ * {(n = n & ~(1<<j))}
  */
 public class Clearbit {
 
     public static void main(String[] args) {
-        int n = 14;
-        int i = 2;
-        int bitmask = ~(1<<i);
+        int n = 34;
+        int j = 2;
+        int bitmask = ~(1<<j);
         int clear = (n & bitmask);
         System.out.println(clear);
 
