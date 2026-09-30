@@ -23,8 +23,8 @@ public class LeftShieftOperator {
     } 
 /*  */
     public static void main(String[] args) {
-        Set_or_Non_Set(13);
+        Set_or_Non_Set(18);
 
-        NewBit(14);
+        NewBit(13);
     }
 }
