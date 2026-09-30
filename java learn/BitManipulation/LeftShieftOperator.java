@@ -18,7 +18,7 @@ public class LeftShieftOperator {
         int mask = 1<<i;
         if( a != mask) {
 
-            System.out.println("new bit");
+            System.out.println("new bit is : ");
         }
     } 
 /*  */
