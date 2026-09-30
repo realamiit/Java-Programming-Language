@@ -1,6 +1,6 @@
 public class SwitchStatement {
     public static void main(String[] args) {
-        int Day = 9;
+        int Day = 7;
         switch (Day) {
             case 1: System.out.println("Today is SunDay");
              break;
