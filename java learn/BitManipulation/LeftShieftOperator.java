@@ -18,13 +18,13 @@ public class LeftShieftOperator {
         int mask = 1<<i;
         if( a != mask) {
 
-            System.out.println("new bit");
+            System.out.println("new bit is : ");
         }
     } 
 /*  */
     public static void main(String[] args) {
-        Set_or_Non_Set(13);
+        Set_or_Non_Set(18);
 
-        NewBit(14);
+        NewBit(13);
     }
 }
