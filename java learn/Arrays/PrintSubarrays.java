@@ -29,14 +29,14 @@ public class PrintSubarrays {
     }
 
     public static void main(String[] args) {
-        int[] Number = { 2, 4, 5, 7, 8 ,9, 10};
+        int[] Number = { 2, 4, 5, 7, 8 ,9, 10, 11, 22};
 
         Print_subarrays(Number);
     }
 }
 
 
-//   Ai By Inhenced the Same code  and nd isne mere third loop ko hi hta diya 
+//   Ai By Inhenced the Same code  and isne mere third loop ko hi hta diya 
 
 // public class PrintSubarrays {
 //     public static void Print_subarrays(int Number[]) {
