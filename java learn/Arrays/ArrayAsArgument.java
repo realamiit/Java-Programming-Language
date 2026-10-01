@@ -7,7 +7,7 @@ public class ArrayAsArgument {
     }
 
     public static void main(String[] args) {
-        int marks[] = { 98, 99, 89, 79 };
+        int marks[] = { 98, 99, 89, 79, 88 };
         int nonChangable = 20;
         Update(marks, nonChangable); // call to update our marks
         System.out.println(nonChangable); // is array ki value change nhi huyiii kyuki aise situvation me Arrays by referance pass hoge
