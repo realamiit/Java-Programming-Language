@@ -29,7 +29,7 @@ public class maxSubarrayOfSum {
     }
 
     public static void main(String[] args) {
-        int[] Number = { 2, 4, 5, 7};
+        int[] Number = { 2, -1, 6, -1, 7};
 
         maxSubarraysum(Number);
 }
