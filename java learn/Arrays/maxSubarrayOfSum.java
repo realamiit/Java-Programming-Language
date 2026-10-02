@@ -31,8 +31,7 @@ public class maxSubarrayOfSum {
 
         System.out.println("Max Sum is : " + maxSum);
     }
-
-
+    
     public static void KadanesAlgo(int number[]){
         int maxSum = Integer.MIN_VALUE;
         int currSum = 0; 
