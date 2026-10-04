@@ -57,5 +57,5 @@ public class maxSubarrayOfSum {
 // Because (-ve) negrative se acha (0) hai 
 // (+ve) +   (+ve) => (+ve) 
 // (big+ve) + (small-ve) => (+ve)  
-// * (small+ve) + (big-ve) = (-ve) == (0)  
+// ** (small+ve) + (big-ve) = (-ve) == (0)  
 // Time complexicity is = O(n) 
