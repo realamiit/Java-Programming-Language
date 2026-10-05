@@ -11,7 +11,7 @@ public class happingWeidth {
             }
             n = n>>1;
         }
-        System.out.println(n);
+        System.out.println(count);
     }
     public static void main(String[] args) {
         happingWiedth(6);
