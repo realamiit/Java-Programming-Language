@@ -19,7 +19,7 @@ public class LinearSearch01 {
 
         String index = Ordered_Food(menue, Order);
         if (index == "-1") {
-            System.out.println("Here's No Dish Avilable to this name!! Order Somthings Else!!");
+            System.out.println("Here's No Dish Avilable to this name! Order Somthings Else From the Option Bellow!");
         } else {
             System.out.println("Thank'U for Ordering!! You are order " + index + " it will Recived From the Counter");
         }
