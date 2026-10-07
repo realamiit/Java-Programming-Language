@@ -16,7 +16,6 @@ public class FindMaxArr {
         int target = 44;
         findMax(arr, target);
         int result =  findMax = target;
-        System.out.println(result);
-        
+        System.out.println(result);   
     }
 }
