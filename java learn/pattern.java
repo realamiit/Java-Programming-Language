@@ -24,7 +24,7 @@ public class pattern {
 
     public static void main(String[] args) {
         System.out.println(pattern1(5));
-        System.out.println(pattern2(7));
+        System.out.println(pattern2(9));
            
     }
 }

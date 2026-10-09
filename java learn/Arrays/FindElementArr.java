@@ -12,9 +12,9 @@ public class FindElementArr {
     }
     
     public static void main(String[] args) {
-        int[] arr = { 22, 44, 65, 69,  66, 71, 64 };
-        int target = 44;
+       int[] arr = { 22, 44, 65, 69,  66, 71, 64 };
+       int target = 44;
         int result = findMax(arr, target);
-        System.out.println(result);   
+        System.out.println(result);
     }
 }
