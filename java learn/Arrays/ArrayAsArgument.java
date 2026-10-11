@@ -1,5 +1,5 @@
 public class ArrayAsArgument {
-    public static void Update(int marks[], int nonChangable) {
+    public static void Update(int marks[50], int nonChangable) {
         nonChangable = 10;
         for (int i = 0; i < marks.length; i++) { // call by Referance
             marks[i] = marks[i] + 1;
