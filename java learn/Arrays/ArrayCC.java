@@ -9,7 +9,7 @@
 public class ArrayCC {
 
     public static void main(String[] args) {
-        int marks[] = new int[30];  // We can change as pe use to are Array of Size 
+        int marks[] = new int[20];  // We can change as pe use to are Array of Size 
 
         int numbers[] = { 1, 3, 5, 6 };
 
