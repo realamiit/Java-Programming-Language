@@ -14,7 +14,7 @@ public class BinarySearch {
     }
 
     public static void main(String[] args) {
-        int[] number = { 2, 4, 5, 6, 9, 4, 3, 1, 12, 11 };
+        int[] number = { 2, 4, 5, 6, 9, 4, 3, 1, 44, 12, 11 };
         int target = 9;
 
         int index = Binary_Search(number, target);
