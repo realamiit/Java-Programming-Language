@@ -20,7 +20,12 @@ public class TrappingRainWater {
             rightMax[i] = Math.max(hieght[j], rightMax[j - 1]);
         }
 
-        
+        int TrappedRainWater = 0;
+        // Loop 
+        for(int i = 0; i<hieght.length; i++) {
+            waterLevel = Math.min(leftMax[i], rightMax[j]);
+        }
+
     }
 
     public static void main(String[] args) {
