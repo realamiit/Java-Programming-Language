@@ -14,12 +14,13 @@ public class TrappingRainWater {
         // calculate Right Max boundary - array
 
         int rightMax[] = new int [hieght.length];
-        rightMax[0] = hieght[0];
+        rightMax[hieght.length - 1] = hieght[hieght.length - 1];
 
-        for(int j=1; j<hieght.length; j++) {
-            rightMax[i] = Math.max(hieght[j], rightMax[j]);
+        for(int j=hieght.length - 2; j>=0; j--) {
+            rightMax[i] = Math.max(hieght[j], rightMax[j - 1]);
         }
 
+        
     }
 
     public static void main(String[] args) {
