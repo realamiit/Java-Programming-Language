@@ -41,6 +41,6 @@ public class TrappingRainWater {
        int[] hieght = {4, 2, 0, 6, 3, 2, 5};
        System.out.println(TrappedRainWater(hieght));
     }
-
-
 }
+
+// Time complexity is = O(n)  and this is the mptimum sollution 
