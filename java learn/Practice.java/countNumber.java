@@ -4,7 +4,7 @@
 public class countNumber {
 
     public static void main(String[] args) {
-        int n = 456778;
+        int n = 4572925;
         int count = 0;
         while(n>0) {
             count++;
