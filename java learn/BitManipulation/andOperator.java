@@ -18,7 +18,7 @@ public class andOperator {
     }
 
     public static void perform(int n, int m) {
-        
+
         while( n != m){
             if(n > m){
                 // System.out.println(n);
@@ -33,7 +33,7 @@ public class andOperator {
     }
 
     public static void main(String[] args) {
-    //    EavenOrOdd(8);
+       EavenOrOdd(8);
        perform(12 , 18);
     }
 }
