@@ -38,7 +38,7 @@ public class TrappingRainWater {
 
     public static void main(String[] args) {
 
-       int[] hieght = {4, 2, 0, 6, 3, 2, 5};
+       int[] hieght = {4, 2, 0, 6, 3, 2, 9};
        System.out.println(TrappedRainWater(hieght));
        System.out.println();
     }
