@@ -1,5 +1,5 @@
 public class BuyAndSellStock {
-    public static int stocks(int prices[]) {
+    public static int Treading(int prices[]) {
         int buyPrice = Integer.MAX_VALUE;
         int maxProfit = 0;
 
@@ -16,8 +16,8 @@ public class BuyAndSellStock {
 
     public static void main(String[] args) {
         int prices[] = {3, 5, 6, 8, 2, 4, 9, 14};  
-        System.out.println(stocks(prices));
+        System.out.println(Treading(prices));
     }
 }
 
-// the Output is 7
+// the Output is 12
