@@ -10,8 +10,8 @@ public class ArrayAsArgument {
         int marks[] = { 98, 99, 89, 79, 88 };
         int nonChangable = 20;
         Update(marks, nonChangable); // call to update our marks
-        System.out.println(nonChangable); // is array ki value change nhi huyiii kyuki aise situvation me Arrays by referance pass hoge
-
+        System.out.println(nonChangable); // is array ki value change nhi huyiii 
+        // kyuki aise situvation me Arrays by referance pass hoge
         // To print our updated marks of Student
         for (int i = 0; i < marks.length; i++) {
             System.out.print(marks[i] + " ");
