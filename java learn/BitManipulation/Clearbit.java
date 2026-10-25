@@ -6,7 +6,7 @@
 public class Clearbit {
 
     public static void main(String[] args) {
-        int n = 34;
+        int n = 20;
         int j = 2;
         int bitmask = ~(1<<j);
         int clear = (n & bitmask);
@@ -14,3 +14,6 @@ public class Clearbit {
 
     }
 }
+
+
+// complexicty is O(1)
