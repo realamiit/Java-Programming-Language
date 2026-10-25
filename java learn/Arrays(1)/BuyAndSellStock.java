@@ -15,7 +15,7 @@ public class BuyAndSellStock {
     }
 
     public static void main(String[] args) {
-        int prices[] = {3, 5, 6, 8, 2, 4, 9, 14};  
+        int prices[] = {3, 5, 6, 8, 2, 4, 9, 5 , 14, 15};  
         System.out.println(Treading(prices));
     }
 }
