@@ -45,3 +45,5 @@ public class TrappingRainWater {
 }
 
 // Time complexity is = O(n)  and this is the mptimum sollution 
+
+// Output is : 13
