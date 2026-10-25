@@ -21,3 +21,9 @@ public class BuyAndSellStock {
 }
 
 // the Output is 12
+
+/*
+we can cheak it to add some more element tha t the outout is
+ change becausewe add unique elemement in the code and the same array 
+ butt  when we put the same example in the also existing in the element in the array the output is note change actualy     
+*/
