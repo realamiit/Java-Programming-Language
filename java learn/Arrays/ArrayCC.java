@@ -21,5 +21,6 @@ public class ArrayCC {
         System.out.println(moreNumber);
         System.out.println(numbers);
         System.out.println(marks);
+        System.out.println(fruits+);
     }
 }
