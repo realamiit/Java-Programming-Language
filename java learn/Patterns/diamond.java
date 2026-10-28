@@ -89,11 +89,11 @@ public class diamond {
     *****
      ***
       *
-       */
+*/
 
     public static void main(String[] args) {
-        diamond_pattern(4);
-        Odd_Diamand_Pattern(4);
+        diamond_pattern(8);
+        Odd_Diamand_Pattern(6);
     }
 
 }
