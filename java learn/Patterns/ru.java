@@ -9,7 +9,8 @@ public class ru {
         System.out.println(arr);
         System.out.println(arr[5]);
         System.out.println(muu);
-        System.out.println(arra);
+        System.out.println(array);
+        
     }
 
 }
