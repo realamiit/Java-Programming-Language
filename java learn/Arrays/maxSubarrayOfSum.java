@@ -53,9 +53,9 @@ public class maxSubarrayOfSum {
     }
 }
 
-//  Kadanes Algo is said two negative (-ve) numbers of sum is 0 not -ve or +ve thats it 
-// Because (-ve) negrative se acha (0) hai 
-// (+ve) +   (+ve) => (+ve) 
-// (big+ve) + (small-ve) => (+ve)  
+//  Kadane's Algo is said two negative (-ve) numbers of sum is 0 not -ve or +ve thats it
+// Because (-ve) negrative se acha (0) hai
+// (+ve) +   (+ve) => (+ve)
+// (big+ve) + (small-ve) => (+ve)
 // ** (small+ve) + (big-ve) = (-ve) == (0)  
-// Time complexicity is = O(n) 
+// Time complexicity is = O(n)
