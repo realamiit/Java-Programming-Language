@@ -48,7 +48,7 @@ public class maxSubarrayOfSum {
     }
 
     public static void main(String[] args) {
-        int[] number = { -2, -3, 4, -1, -2, 1, 5, -3 };
+        int[] number = { -2, -3, 4, -1, -2, 1, 5, -3, 7 };
         KadanesAlgo(number);
     }
 }
