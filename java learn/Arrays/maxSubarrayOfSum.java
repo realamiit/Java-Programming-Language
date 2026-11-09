@@ -44,7 +44,7 @@ public class maxSubarrayOfSum {
             }
             maxSum = Math.max(currSum, maxSum);
         }
-        System.out.println("Our max Sum is : "+maxSum);
+        System.out.println("Our max Sum is (Maximum Value) : "+maxSum);
     }
 
     public static void main(String[] args) {
