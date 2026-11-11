@@ -25,7 +25,7 @@ public class BinarrySearch {
 
         // Binary Search ke liye Arrya of element ko sorted hona jaruri hai 
         int[] arr = {5, 15, 22, 22, 44, 63, 77, 95};  //  ((sorted Array is compalasary to perform binary search
-        int key = 63;
+        int key = 15;
 
         System.out.println("Index of the kye Of Value is : "+ binary_Search(arr, key));
     }
