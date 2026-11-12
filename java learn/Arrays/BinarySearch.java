@@ -23,5 +23,6 @@ public class BinarySearch {
         } else {
             System.out.println("Your targeted number is:"+index);
         }
+        System.out.println("the Target element is "+ target);
     }
 }
