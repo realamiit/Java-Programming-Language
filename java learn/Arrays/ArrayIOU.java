@@ -1,5 +1,4 @@
 import java.util.Scanner;
-
 /**
  * Array in Input, Output & Update
  */
@@ -39,7 +38,7 @@ public class ArrayIOU {
         System.out.println("Java : "+marks[6]);
         System.out.println("MERN Stack : "+marks[7]);
 
-        marks[2] = marks[2] + 1;  // Any Operaters we can use here as per need
+        marks[2] = marks[2] + 1;  //Any Operaters we can use here as per need
         System.out.println("Data Structure & Algorithem = "+marks[2]);
 
         // Find Precentage of the all subject
