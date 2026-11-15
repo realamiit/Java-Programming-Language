@@ -20,7 +20,6 @@ public class BinarrySearch {
         }
         return - 1;
     }
-
     public static void main(String[] args) {
 
         // Binary Search ke liye Arrya of element ko sorted hona jaruri hai 
@@ -28,8 +27,6 @@ public class BinarrySearch {
         int key = 15;
 
         System.out.println("Index of the kye Of Value is : "+ binary_Search(arr, key));
-    }
-    
+    }   
 }
-
 // time Complexicity = O(log n)
