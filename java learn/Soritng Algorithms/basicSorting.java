@@ -31,3 +31,5 @@ public class basicSorting {
 
 //  this is not optmize because in Shorting there is many Algo that we can go and find the 
 //and optmize the sollution 
+
+// time  Complexity is = O(n)2
