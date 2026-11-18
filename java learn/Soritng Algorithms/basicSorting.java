@@ -28,3 +28,6 @@ public class basicSorting {
         printArr(arr);
     }
 }
+
+//  this is not optmize because in Shorting there is many Algo that we can go and find the 
+//and optmize the sollution 
