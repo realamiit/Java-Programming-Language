@@ -1,0 +1,30 @@
+import java.util.HashMap;
+import java.util.Map;
+// Leetcode #1. Two Sum
+
+public class twoSum {
+    public int[] twoSumm(int[] nums, int target) {
+            
+        hashMap<integer,integer>hm= new hashMap<integer,integer>();
+        for(int i=0;i<nums.length;i++){
+            int req_num=target_nums[i];
+            if(hm.containKey(req_nums)){
+                int[]arr={hm.get(req_num),i};
+                return arr;
+            }
+            hm.put(nums[i],i);
+        }
+        return null;
+    BRUTE fORCE Algo
+
+    for experties
+     ()
+    }
+    public static void main(String[] args) {
+        int[] nums = {2, 7, 11, 15};
+        int target = (0 , 1);
+
+        int output = twoSumm();
+        System.out.println(cheaker.output(twoSumm(nums, target)));
+    }
+}

@@ -1,6 +1,6 @@
 import java.util.HashMap;
 import java.util.Map;
-
+// Leetcode #217. Contains Duplicate
 public class containDublicate {
 
     public boolean ContainsDuplicate(int[] nums) {
