@@ -1,5 +1,6 @@
 import java.util.HashMap;
 import java.util.Map;
+import java.util.Arrays;
 // Leetcode #1. Two Sum
 
 public class twoSum {
@@ -13,7 +14,7 @@ public class twoSum {
             return new int[] {map.get(complement),i};
         }
         else{
-            map.put(nums[i],1);
+            map.put(nums[i],i);
         }       
     }
     throw new IllegalArgumentException("no match");
@@ -35,9 +36,9 @@ public class twoSum {
     }
     public static void main(String[] args) {
         int[] nums = {2, 7, 11, 15};
-        int target = 0, 1;
+        int target = 9;
 
-        int output = twoSumm();
-        System.out.println(cheaker.output(twoSumm(nums, target)));
+        int[] output = new twoSum().twoSumm(nums, target);
+        System.out.println(Arrays.toString(output));
     }
 }
