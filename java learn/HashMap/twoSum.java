@@ -13,7 +13,7 @@ public class twoSum {
             return new int[] {map.get(complement),i};
         }
         else{
-            map.put(nums[i],i);
+            map.put(nums[i],1);
         }       
     }
     throw new IllegalArgumentException("no match");
@@ -35,7 +35,7 @@ public class twoSum {
     }
     public static void main(String[] args) {
         int[] nums = {2, 7, 11, 15};
-        int target = (0 , 1);
+        int target = 0, 1;
 
         int output = twoSumm();
         System.out.println(cheaker.output(twoSumm(nums, target)));
