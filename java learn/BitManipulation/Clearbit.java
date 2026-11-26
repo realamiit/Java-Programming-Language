@@ -6,9 +6,9 @@
 public class Clearbit {
 
     public static void main(String[] args) {
-        int n = 20;
+        int n = 70;
         int j = 2;
-        int bitmask = ~(1<<j);
+        int bitmask = ~(1<<j); 
         int clear = (n & bitmask);
         System.out.println(clear);
 
@@ -17,3 +17,4 @@ public class Clearbit {
 
 
 // complexicty is O(1)
+//  we can also  do it thrue the bit manipulation ;
