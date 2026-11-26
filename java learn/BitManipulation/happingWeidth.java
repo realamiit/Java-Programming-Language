@@ -9,11 +9,11 @@ public class happingWeidth {
             if((n&1) == 0) {
                 count++;
             }
-            n = n>>1;
+            n = n>>1;   // bitwise left shift(<<)
         }
         System.out.println(count);
     }
     public static void main(String[] args) {
-        happingWiedth(6);
+        happingWiedth(9);
     }
 }
