@@ -2,7 +2,7 @@
  * Left Shieft Operator  (<<)
  */
 public class LeftShieftOperator {
-    public static void Set_or_Non_Set(int a) {
+    public static void SetOrNonSet(int a) {
         
         int i = 2;
         int mask = a<<i;
@@ -16,14 +16,14 @@ public class LeftShieftOperator {
     public static void NewBit(int a) {
         int i = 2;
         int mask = 1<<i;
-        if( a != mask) {
+        if( a != mask) {  // here the operator checks whether two values are different or not
 
             System.out.println("new bit is : ");
         }
     } 
 /*  */
     public static void main(String[] args) {
-        Set_or_Non_Set(18);
+        SetOrNonSet(18);
 
         NewBit(13);
     }
