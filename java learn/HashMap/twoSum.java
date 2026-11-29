@@ -42,3 +42,13 @@ public class twoSum {
         System.out.println(Arrays.toString(output));
     }
 }
+
+//   explain the code
+// 1. Create a HashMap to store the numbers and their indices.
+// 2. Iterate through the array of numbers.
+// 3. For each number, calculaate the complement (the number neededd to reach the target).
+// 4. Check if the complement is already in the HashMap.
+// 5. If it is, returnn the indices of the current number and the complement.
+// 6. If not, add the current number and its index to the HashMap.
+// 7. If no solution is found after checkinggg all number, throw an exception indicatiing that no match was found.
+// 
