@@ -33,3 +33,4 @@ public class basicSorting {
 //and optmize the sollution 
 
 // time  Complexity is = O(n)2
+// Space Complexity is = O(log n)
