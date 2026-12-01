@@ -43,3 +43,6 @@ public class SortTheArray {
 // Add more things to it makes more itractive it works more thins 
 // to like first take user input from user size of array than gave arrray element thab u need to 
 // sort assending or dessinding than its return the output "
+
+// complexity TC = O(n log n) 
+// SC = O(n)
