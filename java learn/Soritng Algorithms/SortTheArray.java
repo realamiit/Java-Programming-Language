@@ -30,7 +30,7 @@ public class SortTheArray {
                 numbers[i] = numbers[j];
                 numbers[j] = temp;
             }
-        } else if (order != 'a') {
+        } else if (order != 'a') {  // single inverted comma ('') here char type of  adn u know about double inverted comma(" ") is String define and java in String is immutable
             System.out.println("Invalid choice. Sorting ascending by default.");
         }
 
