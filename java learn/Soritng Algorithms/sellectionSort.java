@@ -33,3 +33,8 @@ public class sellectionSort{
 }
 
 // Time complexity is O(n^2)
+
+// Summary: Selection sort repeatedly finds the smallest value in the unsorted
+// part of the array and swaps it into the next position. The outer loop picks
+// that position, and the inner loop searches for the minimum. The array is
+// sorted in place, with O(n^2) time complexity and O(1) extra space.
