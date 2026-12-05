@@ -1,39 +1,40 @@
-import java.util.Scanner;
-
 /**
  * And Operator (&)
  */
 public class andOperator {
-    public static void EavenOrOdd(int n) {
-        // Scanner sc = new Scanner(System.in);
-
-        // System.out.println("Enter your number ");
-        // int n = sc.nextInt();
-        if((n & 1) == 0) {
-            System.out.println("Number is Eaven ");
+    public static void evenOrOdd(int n) {
+        if ((n & 1) == 0) {
+            System.out.println("Number is Even");
         } else {
-            System.out.println("The number is Odd");
+            System.out.println("Number is Odd");
         }
-        
+    }
+
+    public static void EavenOrOdd(int n) {
+        evenOrOdd(n);
+    }
+
+    public static long greatestCommonDivisor(int a, int b) {
+        long x = a;
+        long y = b;
+
+        x = x < 0 ? -x : x;
+        y = y < 0 ? -y : y;
+
+        while (y != 0) {
+            long remainder = x % y;
+            x = y;
+            y = remainder;
+        }
+        return x;
     }
 
     public static void perform(int n, int m) {
-
-        while( n != m){
-            if(n > m){
-                // System.out.println(n);
-                n = n - m;
-            } else {
-                m = m - n;
-                // System.out.println(m);
-            }
-           
-        }
-         System.out.println(n);
+        System.out.println(greatestCommonDivisor(n, m));
     }
 
     public static void main(String[] args) {
-       EavenOrOdd(8);
-       perform(12 , 18);
+        evenOrOdd(8);
+        perform(12, 18);
     }
 }
