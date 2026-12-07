@@ -13,3 +13,7 @@ public class findCharOfLength{
             System.out.println(selectWord);
     }
 }
+
+
+//  Time Complexity : O(n)  because Array ki length baar baar cheak hog thrue the whilw loop
+//  Space Complexity : O(1) because no neeed Use Extra Space
