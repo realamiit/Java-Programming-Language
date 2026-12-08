@@ -8,9 +8,9 @@ public class validAnagram {
         char[] tSort = t.toCharArray();
         Arrays.sort(sSort);
         Arrays.sort(tSort);
+        return Arrays.equals(sSort, tSort);
     }
     public static void main(String[] args) {
-        int s = "Str";
-        int t = "Star";
+        ValidAnagram("racecar", "carrace");
     }
 }
