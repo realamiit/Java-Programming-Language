@@ -11,6 +11,6 @@ public class findSum {
             n = n/10;
             
         }
-        System.out.println(sum);
+        System.out.println("Sum of Given Numbers of: "+sum);
     }
 }
