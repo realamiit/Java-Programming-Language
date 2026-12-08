@@ -1,7 +1,9 @@
+import java.util.Arrays;
+
 public class validAnagram {
 
-    public static void ValidAnagram(int s, int t) {
-        if(s.length != t.length) {
+    public static boolean ValidAnagram(String s, String t) {
+        if (s.length() != t.length()) {
             return false;
         }
         char[] sSort = s.toCharArray();
@@ -11,6 +13,8 @@ public class validAnagram {
         return Arrays.equals(sSort, tSort);
     }
     public static void main(String[] args) {
-        ValidAnagram("racecar", "carrace");
+        String s = "racecar";
+        String t = "carrace";
+        System.out.println(ValidAnagram(s, t));
     }
 }
