@@ -15,7 +15,6 @@ public class TrappingRainWater {
         }
 
         // calculate Right Max boundary - array
-
         int rightMax[] = new int [n];
         rightMax[n - 1] = hieght[n - 1];
 
@@ -38,7 +37,7 @@ public class TrappingRainWater {
 
     public static void main(String[] args) {
 
-       int[] hieght = {4, 2, 0, 6, 3, 2, 9};
+       int[] hieght = {4, 2, 0, 6, 3, 2, 7, 4, 9};  // it would be change the Size of container
        System.out.println(TrappedRainWater(hieght));
        System.out.println();
     }
