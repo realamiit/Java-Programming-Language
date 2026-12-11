@@ -8,7 +8,7 @@ public class sellectionSort{
                     minPos = j;
                 }
             }
-            // swapp
+            // swapp 
             int temp = arr[minPos];
             arr[minPos] = arr[i];
             arr[i] = temp;
