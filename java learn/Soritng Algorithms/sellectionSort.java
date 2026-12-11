@@ -34,9 +34,11 @@ public class sellectionSort{
     }
 }
 
-// Time complexity is O(n^2)
+// Time complexity is O(n log n)
 
 // Summary: Selection sort repeatedly finds the smallest value in the unsorted
 // part of the array and swaps it into the next position. The outer loop picks
 // that position, and the inner loop searches for the minimum. The array is
 // sorted in place, with O(n^2) time complexity and O(1) extra space.
+
+// Arrays.sort(arr, 0, 3);thrue this we get the output is : 1 4 5 3 2 this and the complexity is also reduced from O(n^2) to O(n log n)
