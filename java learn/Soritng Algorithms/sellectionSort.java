@@ -1,3 +1,4 @@
+import java.util.Arrays;
 public class sellectionSort{
     public static void sellectionSort(int arr[]) {
         for(int i=0; i<=arr.length-1; i++) {
@@ -27,7 +28,8 @@ public class sellectionSort{
     public static void main(String[] args) {
         int arr[] = {5, 4, 1, 3, 2};
 
-        sellectionSort(arr);
+        // sellectionSort(arr);
+        Arrays.sort(arr, 0, 3);
         printArr(arr);
     }
 }

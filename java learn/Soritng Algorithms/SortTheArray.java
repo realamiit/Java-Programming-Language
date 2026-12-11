@@ -23,7 +23,7 @@ public class SortTheArray {
         System.out.print("Sort ascending or descending (a/d): ");
         char order = scanner.next().toLowerCase().charAt(0);
 
-        Arrays.sort(numbers);   // iski time complexity hogi =  O(n log n)  baki sbka to O(n) me hi reh jayega
+        Arrays.sort(numbers);   // Time complexity: O(n log n)
         if (order == 'd') {
             for (int i = 0, j = numbers.length - 1; i < j; i++, j--) {
                 int temp = numbers[i];
