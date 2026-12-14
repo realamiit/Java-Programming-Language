@@ -43,4 +43,5 @@ public class sellectionSort{
 // that position, and the inner loop searches for the minimum. The array is
 // sorted in place, with O(n^2) time complexity and O(1) extra space.
 
-// Arrays.sort(arr, 0, 3);thrue this we get the output is : 1 4 5 3 2 this and the complexity is also reduced from O(n^2) to O(n log n)
+// Arrays.sort(arr, 0, 3);thrue this we get the output is : 1 4 5 3 2
+//  this and the complexity is also reduced from O(n^2) to O(n log n)
