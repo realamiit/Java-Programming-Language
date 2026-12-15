@@ -1,4 +1,4 @@
-import java.util.Arrays;
+import java.util.*;
 
 /**
  * Array basics:
@@ -41,7 +41,7 @@ public class ArrayCC {
             System.out.println(i + ": " + fruits[i]);
         }
 
-        // Enhanced for-loop:; reads each element, but does not provide indexes
+        // Enhanced for loop:; reads each element, but does not provide indexes
         System.out.println("\nNumbers using an enhanced for-loop:");
         for (int number : numbers) {
             System.out.print(number + " ");
