@@ -24,6 +24,7 @@ public class ArrayCC {
         marks[2] = 78;
         marks[3] = 95;
         marks[4] = 88;
+        marks[5] = 74;
 
         // Arrays.toString() prints the values instead of an object address
         System.out.println("Marks: " + Arrays.toString(marks));
