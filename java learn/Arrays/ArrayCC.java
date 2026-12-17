@@ -19,7 +19,7 @@ public class ArrayCC {
         String[] fruits = { "Apple", "Mango", "Chikuu", "Orange", "Pineapple", "Litchi" };
 
         // Assign values to an array created with new
-        marks[0] = 85;
+        marks[0] = 85;       
         marks[1] = 90;
         marks[2] = 78;
         marks[3] = 95;
