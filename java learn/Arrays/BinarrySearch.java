@@ -7,7 +7,7 @@ public class BinarrySearch {
         int start = 0, end = arr.length-1;
 
         while(start <= end) {
-            int mid = (start + end) / 2;   // ye hmne is liye likha hai taki bade numbers me ingiger Overflow na ho that's why we use in the code
+            // int mid = (start +(end-start) / 2);   // ye hmne is liye likha hai taki bade numbers me ingiger Overflow na ho that's why we use in the code
 
             // Comperision
             if(arr[mid] == key) {   // Found
@@ -23,7 +23,7 @@ public class BinarrySearch {
     public static void main(String[] args) {
 
         // Binary Search ke liye Arrya of element ko sorted hona jaruri hai 
-        int[] arr = {5, 15, 22, 22, 44, 63, 77, 95};  //  ((sorted Array is compalasary to perform binary search
+        int[] arr = {5, 15, 22, 22, 44, 63, 77, 95 , 22};  //  ((sorted Array is compalasary to perform binary search
         int key = 15;
 
         System.out.println("Index of the kye Of Value is : "+ binary_Search(arr, key));
