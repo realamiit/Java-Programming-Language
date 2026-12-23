@@ -35,8 +35,8 @@ public class twoSum {
     //  ()
     }
     public static void main(String[] args) {
-        int[] nums = {2, 7, 11, 15};
-        int target = 9;
+        int[] nums = {2, 8, 7, 11, 15};
+        int target = 13;
 
         int[] output = new twoSum().twoSumm(nums, target);
         System.out.println(Arrays.toString(output));
