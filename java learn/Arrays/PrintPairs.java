@@ -3,7 +3,7 @@
  */
 public class PrintPairs {
 
-    public static void Pairs(int arr[]) {
+    public static void Pairs(int arr[]) { 
         int tp = 0;
         for(int i=0; i<arr.length; i++) {
             int current = arr[i];     //  this is Are Array Current Location
@@ -21,9 +21,7 @@ public class PrintPairs {
         Pairs(arr);
         }
 }
-
-
-// hmare output :
+// here is output :
 /*
 (2,4)(2,5)(2,6)(2,12)(2,14)
 (4,5)(4,6)(4,12)(4,14)
@@ -36,5 +34,4 @@ Total numbers of pairs = 15
 Time Complexicity : O(N2)
 Space Complexicity : O(1)
 
-tp proportional to n2 thatts why n+(n-1)+(n-2)+(n-3)+(n-4)+(n-5) so on thats why
-*/
+tp proportional to n2 thatts why n+(n-1)+(n-2)+(n-3)+(n-4)+(n-5) so on thats whyy */
