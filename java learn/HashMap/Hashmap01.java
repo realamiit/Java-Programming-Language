@@ -20,7 +20,7 @@ public class Hashmap01{
 
 // put(key,value) => Insert/update
 
-// get(key) => Value nikaalna
+// get(key) => Value nikaalna  tc is: O(1) 
 
 // remove(key) => Delete karna
 
