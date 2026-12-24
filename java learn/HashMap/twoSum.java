@@ -29,9 +29,6 @@ public class twoSum {
         //     hm.put(nums[i],i);
         // }
         // return null;
-    // BRUTE fORCE Algo
-
-    // for experties
     //  ()
     }
     public static void main(String[] args) {
