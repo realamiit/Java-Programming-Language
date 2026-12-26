@@ -2,8 +2,8 @@ import java.util.*;
 
 public class InBuild{
 
-    public static void printArr(int arr[]) {
-        int n = arr.length;
+    public static void printArr(double arr[]) {
+        double n = arr.length;
         for (int i = 0; i < n; i++) {
             System.out.print(arr[i]);
             if (i < arr.length + 1) {
@@ -15,7 +15,7 @@ public class InBuild{
 
     public static void main(String[] args) {
 
-        int[] arr = {5, 3, 6, 4, 33, 10, 50, 12, 43};
+        double[] arr = {5, 3.2, 4.1, 3, 6, 4, 33, 10, 50, 12, 43};
         Arrays.sort(arr);
         printArr(arr);
     }
