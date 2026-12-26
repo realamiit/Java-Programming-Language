@@ -1,4 +1,5 @@
 import java.util.*;
+// Question: Array mein har number kitni baar aaya hai?
 
 public class Hashmap02{
     public static void main(String[] args) {
