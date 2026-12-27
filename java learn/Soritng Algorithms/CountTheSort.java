@@ -35,7 +35,7 @@ public class CountTheSort {
     }
 
     public static void main(String[] args) {
-        int arr[] = {4, 5, 3, 2, 8};
+        int arr[] = {4, 5, 3, 2, 8, 1, 2, 2, 1, 1, 7, 8, 9, 4, 5};
         countingSort(arr);
         printArr(arr);
     }
