@@ -1,13 +1,13 @@
 import java.util.Arrays;
 
 class SortingAlgo {
-    // Adjacent values ko compare karke galat order mein hon to swap karta hai.
+    // Adjacent values ko compare karke galat order mein hon to swap karta hai
     public static void bubbleSort(int[] arr) {
         for (int i = 0; i < arr.length - 1; i++) {
             // Agar is round mein swap na ho, array pehle se sorted hai.
             boolean swapped = false;
 
-            // Har round ke baad sabse bada unsorted number end mein pahunchta hai.
+            // Har round ke baad sabse bada unsorted number end mein pahunchta ha
             for (int j = 0; j < arr.length - 1 - i; j++) {
                 if (arr[j] > arr[j + 1]) {
                     int temp = arr[j];
@@ -23,7 +23,7 @@ class SortingAlgo {
         }
     }
 
-    // Har position ke liye baaki array mein sabse chhota number dhoondhta hai.
+    // Har position ke liye baaki array mein sabse chhota number dhoondhta hai
     public static void selectionSort(int[] arr) {
         for (int i = 0; i < arr.length - 1; i++) {
             int smallestIndex = i;
@@ -34,7 +34,7 @@ class SortingAlgo {
                 }
             }
 
-            // Sabse chhote number ko current position par rakhta hai.
+            // Sabse chhote number ko current position par rakhta hai
             int temp = arr[i];
             arr[i] = arr[smallestIndex];
             arr[smallestIndex] = temp;
@@ -61,12 +61,12 @@ class SortingAlgo {
         int[] numbers = {3, 6, 2, 1, 8, 7, 4, 5, 3};
 
         // Sorting original array ko change karti hai, isliye har algorithm ko
-        // same unsorted input dene ke liye alag copy (clone) banate hain.
+        // same unsorted input dene ke liye alag copy (clone) banate hain
         int[] bubbleArray = numbers.clone();
         bubbleSort(bubbleArray);
 
-        // Label aur sorted array ko ek line mein print karne ke liye text (String) hai.
-        // Arrays.toString() int[] ko readable text, jaise "[1, 2, 3]", mein badalta hai.
+        // Label aur sorted array ko ek line mein print karne ke liye text (String) hai
+        // Arrays.toString() int[] ko readable text, jaise "[1, 2, 3]", mein badalta hai
         System.out.println("Bubble sort:    " + Arrays.toString(bubbleArray));
 
         int[] selectionArray = numbers.clone();
