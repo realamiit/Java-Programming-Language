@@ -20,7 +20,7 @@ public class basicSorting {
             System.out.print(arr[i]+" ");
         }
         System.out.println();
-    }
+    // }
 
     public static void main(String[] args) {
         int arr[] = {5, 4, 1, 9, 3, 2};
