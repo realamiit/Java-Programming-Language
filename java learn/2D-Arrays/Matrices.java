@@ -11,10 +11,11 @@ public class Matrices{
             }
         }
         System.out.println("Key not found ");
-            return false;
+        return false;
     }
+    // main
     public static void main(String[] args) {
-        int matrix[] [] = new int[3] [3];
+        int matrix[][] = new int[3] [3];
         int n=matrix.length, m=matrix[0].length;
 
         Scanner arr = new Scanner(System.in);
