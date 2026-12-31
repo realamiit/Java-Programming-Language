@@ -25,7 +25,6 @@ public class Matrices{
                 matrix[i] [j] = arr.nextInt();
             }
         }
-
         // Output
         for(int i=0; i<n; i++) {
             for(int j=0; j<m; j++) {
@@ -36,6 +35,5 @@ public class Matrices{
         search(matrix, 5);
     }
 }
-
 
 // cells = rows *  columns

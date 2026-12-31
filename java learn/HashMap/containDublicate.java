@@ -17,7 +17,7 @@ public class containDublicate {
     }
 
     public static void main(String[] args) {
-        int[] nums = {1, 3, 5, 2, 6, 8, 0};
+        int[] nums = {1, 3, 5, 2, 8, 4, 6, 8, 0};
         containDublicate checker = new containDublicate();
         System.out.println(checker.ContainsDuplicate(nums));
     }
